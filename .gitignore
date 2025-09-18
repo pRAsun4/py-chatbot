@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+.flaskenv
+
+# Database files (if using SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE-specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+
+# Test/coverage files
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Uploaded files
+media/
+uploads/
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# Docker
+.dockerignore
